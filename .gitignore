@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+finding_eval/results/*
+!finding_eval/results/.gitkeep
+linking_eval/results/*
+!linking_eval/results/.gitkeep
